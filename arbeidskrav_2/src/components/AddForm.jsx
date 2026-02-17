@@ -24,21 +24,23 @@ export default function AddForm({ onAddItem }) {
 
   return (
     <form onSubmit={handleSubmit} className="shopping-form">
-      <label class="form-label">
+      <label className="form-label">
         Vare:
         <input
           className="add-product-input"
           type="text"
+          placeholder="Egg"
           value={name}
           onChange={(e) => setName(e.target.value)}
         />
       </label>
 
-      <label class="form-label">
+      <label className="form-label">
         Antall:
         <input
           className="add-product-input"
           type="number"
+          placeholder="2"
           value={quantity}
           onChange={(e) => setQuantity(e.target.value)}
         />

@@ -4,19 +4,22 @@ export default function ShoppingItem({
   onUpdateQuantity,
 }) {
   return (
-    <li>
+    <li className="li-shopping-item">
+      <input
+        className="checkbox-input"
+        type="checkbox"
+        placeholder="Egg"
+        checked={item.bought}
+        onChange={() => onToggleBought(item.id)}
+      />
+
       {item.name}
 
       <input
+        className="quantity-input"
         type="number"
         value={item.quantity}
         onChange={(e) => onUpdateQuantity(item.id, Number(e.target.value))} //Konfererte med AI for å få produktnavn foran antall, og fikk "onChange..." fra AI da jeg sto litt fast
-      />
-
-      <input
-        type="checkbox"
-        checked={item.bought}
-        onChange={() => onToggleBought(item.id)}
       />
     </li>
   );
