@@ -6,9 +6,10 @@ export default function AddForm({ onAddItem }) {
   const [error, setError] = useState("");
 
   function handleSubmit(e) {
+    //Konferert med AI om denne funksjonen. Slet med å få ulike feilmeldinger basert på om vare eller produkt eller begge manglet: https://chatgpt.com/share/699566ab-ae84-8006-a3db-bc25810af715
     e.preventDefault();
 
-    const qty = Number(quantity);
+    const qty = Number(quantity); //Diskutert koden under med ChatGPT da jeg så meg blind på koden: https://chatgpt.com/share/69944d1b-dc54-8006-863a-b21789fe5708
 
     if (!name.trim() && qty <= 0) {
       setError("Legg til vare og antall.");

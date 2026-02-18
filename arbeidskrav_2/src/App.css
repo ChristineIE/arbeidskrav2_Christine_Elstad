@@ -78,7 +78,7 @@
   border-radius: 10px;
 }
 
-/* Se lenke i dokument for kilde angående styling av placeholder */
+/* Se lenke i dokument for kilde for styling av placeholder */
 input::placeholder {
   color: #aaa;
 }
