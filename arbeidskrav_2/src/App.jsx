@@ -11,7 +11,7 @@ function App() {
   ]);
 
   function toggleBought(id) {
-    //Konferert med AI her for å få checkbox klikkbar. Samtale i dokument.
+    //Konferert med AI her for å få checkbox klikkbar. https://chatgpt.com/share/69944ae6-b494-8006-a297-ce6465db2fc4
     setItems((items) =>
       items.map((item) =>
         item.id === id ? { ...item, bought: !item.bought } : item,
@@ -32,7 +32,7 @@ function App() {
   function addItem(name, quantity) {
     setItems((items) => [
       {
-        id: Date.now(), //Konferert med AI her. Finner ikke igjen samtalen, men fikk hjelp til å lage denne funksjonen da jeg sto fast ved Date.now.
+        id: Date.now(), //Konferert med AI. Finner ikke igjen samtalen, men fikk hjelp til å lage denne funksjonen da jeg sto fast ved Date.now.
         name,
         quantity,
         bought: false,

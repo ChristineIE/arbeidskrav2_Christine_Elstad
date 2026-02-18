@@ -78,7 +78,7 @@
   border-radius: 10px;
 }
 
-/* Se lenke i dokument for kilde for styling av placeholder */
+/* Se lenke for kilde for styling av placeholder: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::placeholder */
 input::placeholder {
   color: #aaa;
 }
