@@ -5,15 +5,16 @@ export default function ShoppingItem({
 }) {
   return (
     <li className="li-shopping-item">
-      <input
-        className="checkbox-input"
-        type="checkbox"
-        placeholder="Egg"
-        checked={item.bought}
-        onChange={() => onToggleBought(item.id)}
-      />
+      <label>
+        <input
+          className="checkbox-input"
+          type="checkbox"
+          checked={item.bought}
+          onChange={() => onToggleBought(item.id)}
+        />
 
-      {item.name}
+        {item.name}
+      </label>
 
       <input
         className="quantity-input"

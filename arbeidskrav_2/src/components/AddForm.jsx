@@ -6,13 +6,22 @@ export default function AddForm({ onAddItem }) {
   const [error, setError] = useState("");
 
   function handleSubmit(e) {
-    //Har diskutert funksjonen med AI da jeg sto fast. Se dialog i vedlagt dokument.
     e.preventDefault();
 
     const qty = Number(quantity);
 
-    if (!name.trim() || qty <= 0) {
-      setError("Legg til gyldig vare og antall.");
+    if (!name.trim() && qty <= 0) {
+      setError("Legg til vare og antall.");
+      return;
+    }
+
+    if (!name.trim()) {
+      setError("Legg til vare.");
+      return;
+    }
+
+    if (!quantity || qty <= 0) {
+      setError("Legg til antall.");
       return;
     }
 
